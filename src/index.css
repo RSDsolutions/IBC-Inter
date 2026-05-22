@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-navy-deep: #0F172A;
+  --color-navy-surface: #1E293B;
+  --color-navy-border: #334155;
+  --color-navy-mid: #243347;
+
+  --color-corp-blue: #1D4ED8;
+  --color-corp-blue-hover: #1A42C0;
+
+  --color-sky-accent: #38BDF8;
+  --color-sky-dim: #7DD3FC;
+
+  --color-white-smoke: #F8FAFC;
+  --color-light-surface: #EFF6FF;
+
+  --color-success-green: #10B981;
+  --color-amber-alert: #F59E0B;
+
+  --font-sans: "Inter", sans-serif;
+  --font-sora: "Sora", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0F172A;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 6px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #38BDF8;
+  }
+
+  ::selection {
+    background-color: #1D4ED8;
+    color: #fff;
+  }
+}
+
+@layer utilities {
+  .bg-hero-gradient {
+    background-image: linear-gradient(135deg, #0F172A 0%, #0C1A3A 60%, #0D2352 100%);
+  }
+  .bg-cta-gradient {
+    background-image: linear-gradient(90deg, #1D4ED8, #0EA5E9);
+  }
+  .bg-card-gradient {
+    background-image: linear-gradient(135deg, #1E293B, #1D3461);
+  }
+  .bg-grid-pattern {
+    background-image: radial-gradient(#334155 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .cta-shadow {
+    box-shadow: 0 4px 14px 0 rgba(29, 78, 216, 0.4);
+  }
+  .glass-nav {
+    background: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .input-ring {
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .input-ring:focus {
+    border-color: #1D4ED8;
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+    outline: none;
+  }
+  .section-divider {
+    background: linear-gradient(90deg, transparent, #334155, transparent);
+    height: 1px;
+    width: 100%;
+  }
+}
